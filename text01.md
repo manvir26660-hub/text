@@ -23,3 +23,24 @@ this guide helps you create a student performance sheet in excel to calculate **
   ### Total
   in, **F2**, use this formula
   ## Average
+  In **G2**, use this formula
+  ##Persentage
+  In **H2**, use this formula
+
+  *(Assuming each subject is out of 100)*
+
+  ## Step-3 the format the data
+  - format **total** and **average** columes as numbers (no decimals)
+  - Format **Percrntage** colume as a percentage (e.g.,85%)
+  - make header **bold**and **center-aligned.**
+  - Add **boaders** around the entire data range for better visibility.
+  ## Example Layout
+  | Student name | subject 1|
+  |--------------|----------|
+  |--------------|----------|
+  ## step-4 the format the data
+  - Apply **comditional formating** to highlight
+  -    Low scores
+  -    High percentages
+    This sheet will automatically update totals and percentages when you change scores
+  
